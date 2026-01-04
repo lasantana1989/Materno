@@ -1,0 +1,41 @@
+CRITICAL - 2023-11-03 21:54:40 --> Trying to access array offset on value of type null
+#0 C:\xampp\htdocs\Codeigniter\ServicioGeneral\app\Controllers\GeneralInstitucionController.php(50): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Trying to acces...', 'C:\\xampp\\htdocs...', 50)
+#1 C:\xampp\htdocs\Codeigniter\ServicioGeneral\system\CodeIgniter.php(832): App\Controllers\GeneralInstitucionController->eliminados()
+#2 C:\xampp\htdocs\Codeigniter\ServicioGeneral\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\GeneralInstitucionController))
+#3 C:\xampp\htdocs\Codeigniter\ServicioGeneral\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 C:\xampp\htdocs\Codeigniter\ServicioGeneral\index.php(37): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2023-11-03 21:57:16 --> Trying to access array offset on value of type null
+#0 C:\xampp\htdocs\Codeigniter\ServicioGeneral\app\Controllers\GeneralInstitucionController.php(50): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Trying to acces...', 'C:\\xampp\\htdocs...', 50)
+#1 C:\xampp\htdocs\Codeigniter\ServicioGeneral\system\CodeIgniter.php(832): App\Controllers\GeneralInstitucionController->eliminados()
+#2 C:\xampp\htdocs\Codeigniter\ServicioGeneral\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\GeneralInstitucionController))
+#3 C:\xampp\htdocs\Codeigniter\ServicioGeneral\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 C:\xampp\htdocs\Codeigniter\ServicioGeneral\index.php(37): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2023-11-03 21:58:43 --> Invalid file: GeneralInstitucionEliminadasViews.php
+#0 C:\xampp\htdocs\Codeigniter\ServicioGeneral\system\View\View.php(198): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('GeneralInstituc...')
+#1 C:\xampp\htdocs\Codeigniter\ServicioGeneral\system\Common.php(1089): CodeIgniter\View\View->render('GeneralInstituc...', Array, true)
+#2 C:\xampp\htdocs\Codeigniter\ServicioGeneral\app\Controllers\GeneralInstitucionController.php(63): view('GeneralInstituc...', Array)
+#3 C:\xampp\htdocs\Codeigniter\ServicioGeneral\system\CodeIgniter.php(832): App\Controllers\GeneralInstitucionController->eliminados()
+#4 C:\xampp\htdocs\Codeigniter\ServicioGeneral\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\GeneralInstitucionController))
+#5 C:\xampp\htdocs\Codeigniter\ServicioGeneral\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 C:\xampp\htdocs\Codeigniter\ServicioGeneral\index.php(37): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2023-11-03 22:30:28 --> Undefined variable $institucionesList
+#0 C:\xampp\htdocs\Codeigniter\ServicioGeneral\app\Views\GeneralInstitucion_edt_form.php(46): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined varia...', 'C:\\xampp\\htdocs...', 46)
+#1 C:\xampp\htdocs\Codeigniter\ServicioGeneral\system\View\View.php(210): include('C:\\xampp\\htdocs...')
+#2 C:\xampp\htdocs\Codeigniter\ServicioGeneral\system\View\View.php(213): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#3 C:\xampp\htdocs\Codeigniter\ServicioGeneral\system\Common.php(1089): CodeIgniter\View\View->render('GeneralInstituc...', Array, true)
+#4 C:\xampp\htdocs\Codeigniter\ServicioGeneral\app\Controllers\GeneralInstitucionController.php(119): view('GeneralInstituc...', Array)
+#5 C:\xampp\htdocs\Codeigniter\ServicioGeneral\system\CodeIgniter.php(832): App\Controllers\GeneralInstitucionController->editarFormulario()
+#6 C:\xampp\htdocs\Codeigniter\ServicioGeneral\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\GeneralInstitucionController))
+#7 C:\xampp\htdocs\Codeigniter\ServicioGeneral\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\Codeigniter\ServicioGeneral\index.php(37): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2023-11-03 23:50:26 --> Trying to access array offset on value of type null
+#0 C:\xampp\htdocs\Codeigniter\ServicioGeneral\app\Controllers\SeguridadUsuarioController.php(219): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Trying to acces...', 'C:\\xampp\\htdocs...', 219)
+#1 C:\xampp\htdocs\Codeigniter\ServicioGeneral\system\CodeIgniter.php(832): App\Controllers\SeguridadUsuarioController->registrarUsuario()
+#2 C:\xampp\htdocs\Codeigniter\ServicioGeneral\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\SeguridadUsuarioController))
+#3 C:\xampp\htdocs\Codeigniter\ServicioGeneral\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 C:\xampp\htdocs\Codeigniter\ServicioGeneral\index.php(37): CodeIgniter\CodeIgniter->run()
+#5 {main}

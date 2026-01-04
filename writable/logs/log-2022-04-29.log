@@ -1,0 +1,9 @@
+CRITICAL - 2022-04-29 21:16:23 --> Invalid file: SeguridadRolViews.php
+#0 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\View\View.php(198): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('SeguridadRolVie...')
+#1 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\Common.php(1089): CodeIgniter\View\View->render('SeguridadRolVie...', Array, true)
+#2 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\app\Controllers\SeguridadRolController.php(18): view('SeguridadRolVie...', Array)
+#3 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\CodeIgniter.php(832): App\Controllers\SeguridadRolController->index()
+#4 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\SeguridadRolController))
+#5 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\index.php(37): CodeIgniter\CodeIgniter->run()
+#7 {main}

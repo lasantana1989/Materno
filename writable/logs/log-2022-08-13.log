@@ -1,0 +1,58 @@
+CRITICAL - 2022-08-13 14:14:17 --> Undefined variable $proveedorList
+#0 C:\xampp\htdocs\Codeigniter\ConstrSantana\app\Views\AlmacenProveedorViews.php(42): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined varia...', 'C:\\xampp\\htdocs...', 42)
+#1 C:\xampp\htdocs\Codeigniter\ConstrSantana\system\View\View.php(210): include('C:\\xampp\\htdocs...')
+#2 C:\xampp\htdocs\Codeigniter\ConstrSantana\system\View\View.php(213): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#3 C:\xampp\htdocs\Codeigniter\ConstrSantana\system\Common.php(1089): CodeIgniter\View\View->render('AlmacenProveedo...', Array, true)
+#4 C:\xampp\htdocs\Codeigniter\ConstrSantana\app\Controllers\AlmacenProveedorController.php(31): view('AlmacenProveedo...', Array)
+#5 C:\xampp\htdocs\Codeigniter\ConstrSantana\system\CodeIgniter.php(832): App\Controllers\AlmacenProveedorController->index()
+#6 C:\xampp\htdocs\Codeigniter\ConstrSantana\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AlmacenProveedorController))
+#7 C:\xampp\htdocs\Codeigniter\ConstrSantana\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\Codeigniter\ConstrSantana\index.php(37): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2022-08-13 14:14:37 --> Undefined array key "modadlidad"
+#0 C:\xampp\htdocs\Codeigniter\ConstrSantana\app\Views\AlmacenProveedorViews.php(47): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', 'C:\\xampp\\htdocs...', 47)
+#1 C:\xampp\htdocs\Codeigniter\ConstrSantana\system\View\View.php(210): include('C:\\xampp\\htdocs...')
+#2 C:\xampp\htdocs\Codeigniter\ConstrSantana\system\View\View.php(213): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#3 C:\xampp\htdocs\Codeigniter\ConstrSantana\system\Common.php(1089): CodeIgniter\View\View->render('AlmacenProveedo...', Array, true)
+#4 C:\xampp\htdocs\Codeigniter\ConstrSantana\app\Controllers\AlmacenProveedorController.php(31): view('AlmacenProveedo...', Array)
+#5 C:\xampp\htdocs\Codeigniter\ConstrSantana\system\CodeIgniter.php(832): App\Controllers\AlmacenProveedorController->index()
+#6 C:\xampp\htdocs\Codeigniter\ConstrSantana\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AlmacenProveedorController))
+#7 C:\xampp\htdocs\Codeigniter\ConstrSantana\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\Codeigniter\ConstrSantana\index.php(37): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2022-08-13 16:32:18 --> Invalid file: AlmacenProveedorEliminadosViews.php
+#0 C:\xampp\htdocs\Codeigniter\ConstrSantana\system\View\View.php(198): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('AlmacenProveedo...')
+#1 C:\xampp\htdocs\Codeigniter\ConstrSantana\system\Common.php(1089): CodeIgniter\View\View->render('AlmacenProveedo...', Array, true)
+#2 C:\xampp\htdocs\Codeigniter\ConstrSantana\app\Controllers\AlmacenProveedorController.php(39): view('AlmacenProveedo...', Array)
+#3 C:\xampp\htdocs\Codeigniter\ConstrSantana\system\CodeIgniter.php(832): App\Controllers\AlmacenProveedorController->eliminados()
+#4 C:\xampp\htdocs\Codeigniter\ConstrSantana\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AlmacenProveedorController))
+#5 C:\xampp\htdocs\Codeigniter\ConstrSantana\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 C:\xampp\htdocs\Codeigniter\ConstrSantana\index.php(37): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2022-08-13 16:36:42 --> Invalid file: AlmacenProveedorEliminadosViews.php
+#0 C:\xampp\htdocs\Codeigniter\ConstrSantana\system\View\View.php(198): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('AlmacenProveedo...')
+#1 C:\xampp\htdocs\Codeigniter\ConstrSantana\system\Common.php(1089): CodeIgniter\View\View->render('AlmacenProveedo...', Array, true)
+#2 C:\xampp\htdocs\Codeigniter\ConstrSantana\app\Controllers\AlmacenProveedorController.php(39): view('AlmacenProveedo...', Array)
+#3 C:\xampp\htdocs\Codeigniter\ConstrSantana\system\CodeIgniter.php(832): App\Controllers\AlmacenProveedorController->eliminados()
+#4 C:\xampp\htdocs\Codeigniter\ConstrSantana\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AlmacenProveedorController))
+#5 C:\xampp\htdocs\Codeigniter\ConstrSantana\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 C:\xampp\htdocs\Codeigniter\ConstrSantana\index.php(37): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2022-08-13 17:02:45 --> Undefined variable $productosList
+#0 C:\xampp\htdocs\Codeigniter\ConstrSantana\app\Views\AlmacenProveedor_edt_form.php(46): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined varia...', 'C:\\xampp\\htdocs...', 46)
+#1 C:\xampp\htdocs\Codeigniter\ConstrSantana\system\View\View.php(210): include('C:\\xampp\\htdocs...')
+#2 C:\xampp\htdocs\Codeigniter\ConstrSantana\system\View\View.php(213): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#3 C:\xampp\htdocs\Codeigniter\ConstrSantana\system\Common.php(1089): CodeIgniter\View\View->render('AlmacenProveedo...', Array, true)
+#4 C:\xampp\htdocs\Codeigniter\ConstrSantana\app\Controllers\AlmacenProveedorController.php(87): view('AlmacenProveedo...', Array)
+#5 C:\xampp\htdocs\Codeigniter\ConstrSantana\system\CodeIgniter.php(832): App\Controllers\AlmacenProveedorController->editarFormulario()
+#6 C:\xampp\htdocs\Codeigniter\ConstrSantana\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AlmacenProveedorController))
+#7 C:\xampp\htdocs\Codeigniter\ConstrSantana\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\Codeigniter\ConstrSantana\index.php(37): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2022-08-13 17:03:19 --> Undefined array key "ci"
+#0 C:\xampp\htdocs\Codeigniter\ConstrSantana\app\Controllers\AlmacenProveedorController.php(94): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', 'C:\\xampp\\htdocs...', 94)
+#1 C:\xampp\htdocs\Codeigniter\ConstrSantana\system\CodeIgniter.php(832): App\Controllers\AlmacenProveedorController->editarProveedor()
+#2 C:\xampp\htdocs\Codeigniter\ConstrSantana\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AlmacenProveedorController))
+#3 C:\xampp\htdocs\Codeigniter\ConstrSantana\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 C:\xampp\htdocs\Codeigniter\ConstrSantana\index.php(37): CodeIgniter\CodeIgniter->run()
+#5 {main}

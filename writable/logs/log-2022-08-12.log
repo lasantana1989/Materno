@@ -1,0 +1,22 @@
+CRITICAL - 2022-08-12 17:35:05 --> Undefined variable $productosList
+#0 C:\xampp\htdocs\Codeigniter\ConstrSantana\app\Views\AlmacenProducto_edt_form.php(30): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined varia...', 'C:\\xampp\\htdocs...', 30)
+#1 C:\xampp\htdocs\Codeigniter\ConstrSantana\system\View\View.php(210): include('C:\\xampp\\htdocs...')
+#2 C:\xampp\htdocs\Codeigniter\ConstrSantana\system\View\View.php(213): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#3 C:\xampp\htdocs\Codeigniter\ConstrSantana\system\Common.php(1089): CodeIgniter\View\View->render('AlmacenProducto...', Array, true)
+#4 C:\xampp\htdocs\Codeigniter\ConstrSantana\app\Controllers\AlmacenProductoController.php(84): view('AlmacenProducto...', Array)
+#5 C:\xampp\htdocs\Codeigniter\ConstrSantana\system\CodeIgniter.php(832): App\Controllers\AlmacenProductoController->editarFormulario()
+#6 C:\xampp\htdocs\Codeigniter\ConstrSantana\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AlmacenProductoController))
+#7 C:\xampp\htdocs\Codeigniter\ConstrSantana\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\Codeigniter\ConstrSantana\index.php(37): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2022-08-12 17:36:57 --> Undefined array key "id_rol"
+#0 C:\xampp\htdocs\Codeigniter\ConstrSantana\app\Views\AlmacenProducto_edt_form.php(42): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', 'C:\\xampp\\htdocs...', 42)
+#1 C:\xampp\htdocs\Codeigniter\ConstrSantana\system\View\View.php(210): include('C:\\xampp\\htdocs...')
+#2 C:\xampp\htdocs\Codeigniter\ConstrSantana\system\View\View.php(213): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#3 C:\xampp\htdocs\Codeigniter\ConstrSantana\system\Common.php(1089): CodeIgniter\View\View->render('AlmacenProducto...', Array, true)
+#4 C:\xampp\htdocs\Codeigniter\ConstrSantana\app\Controllers\AlmacenProductoController.php(84): view('AlmacenProducto...', Array)
+#5 C:\xampp\htdocs\Codeigniter\ConstrSantana\system\CodeIgniter.php(832): App\Controllers\AlmacenProductoController->editarFormulario()
+#6 C:\xampp\htdocs\Codeigniter\ConstrSantana\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AlmacenProductoController))
+#7 C:\xampp\htdocs\Codeigniter\ConstrSantana\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\Codeigniter\ConstrSantana\index.php(37): CodeIgniter\CodeIgniter->run()
+#9 {main}

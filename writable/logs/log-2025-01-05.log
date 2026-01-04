@@ -1,0 +1,18 @@
+CRITICAL - 2025-01-05 15:42:59 --> Required parameter $password follows optional parameter $user
+#0 C:\xampp\htdocs\Codeigniter\Materno\system\Autoloader\Autoloader.php(264): CodeIgniter\Debug\Exceptions->errorHandler(8192, 'Required parame...', 'C:\\xampp\\htdocs...', 51)
+#1 C:\xampp\htdocs\Codeigniter\Materno\system\Autoloader\Autoloader.php(264): include_once()
+#2 C:\xampp\htdocs\Codeigniter\Materno\system\Autoloader\Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile('C:\\xampp\\htdocs...')
+#3 C:\xampp\htdocs\Codeigniter\Materno\system\Autoloader\Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers...')
+#4 C:\xampp\htdocs\Codeigniter\Materno\app\Controllers\SeguridadUsuarioController.php(30): CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers...')
+#5 C:\xampp\htdocs\Codeigniter\Materno\system\CodeIgniter.php(809): App\Controllers\SeguridadUsuarioController->__construct()
+#6 C:\xampp\htdocs\Codeigniter\Materno\system\CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#7 C:\xampp\htdocs\Codeigniter\Materno\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\Codeigniter\Materno\index.php(37): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2025-01-05 15:50:24 --> Call to a member function set() on null
+#0 C:\xampp\htdocs\Codeigniter\Materno\app\Controllers\SeguridadUsuarioController.php(225): App\Controllers\SeguridadPerfilController->login(Array, '123456789')
+#1 C:\xampp\htdocs\Codeigniter\Materno\system\CodeIgniter.php(832): App\Controllers\SeguridadUsuarioController->login()
+#2 C:\xampp\htdocs\Codeigniter\Materno\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\SeguridadUsuarioController))
+#3 C:\xampp\htdocs\Codeigniter\Materno\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 C:\xampp\htdocs\Codeigniter\Materno\index.php(37): CodeIgniter\CodeIgniter->run()
+#5 {main}

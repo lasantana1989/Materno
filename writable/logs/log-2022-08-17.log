@@ -1,0 +1,50 @@
+ERROR - 2022-08-17 20:29:18 --> Cannot add or update a child row: a foreign key constraint fails (`constrsantana`.`entrada`, CONSTRAINT `FK_entrada_proveedor` FOREIGN KEY (`id_proveedor`) REFERENCES `proveedor` (`id_proveedor`))
+CRITICAL - 2022-08-17 20:29:18 --> Cannot add or update a child row: a foreign key constraint fails (`constrsantana`.`entrada`, CONSTRAINT `FK_entrada_proveedor` FOREIGN KEY (`id_proveedor`) REFERENCES `proveedor` (`id_proveedor`))
+#0 C:\xampp\htdocs\Codeigniter\ConstrSantana\system\Database\MySQLi\Connection.php(292): mysqli->query('INSERT INTO `en...', 0)
+#1 C:\xampp\htdocs\Codeigniter\ConstrSantana\system\Database\BaseConnection.php(670): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `en...')
+#2 C:\xampp\htdocs\Codeigniter\ConstrSantana\system\Database\BaseConnection.php(598): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `en...')
+#3 C:\xampp\htdocs\Codeigniter\ConstrSantana\system\Database\BaseBuilder.php(1771): CodeIgniter\Database\BaseConnection->query('INSERT INTO `en...', Array, false)
+#4 C:\xampp\htdocs\Codeigniter\ConstrSantana\system\Model.php(239): CodeIgniter\Database\BaseBuilder->insert()
+#5 C:\xampp\htdocs\Codeigniter\ConstrSantana\system\BaseModel.php(738): CodeIgniter\Model->doInsert(Array)
+#6 C:\xampp\htdocs\Codeigniter\ConstrSantana\system\Model.php(625): CodeIgniter\BaseModel->insert(Array, false)
+#7 C:\xampp\htdocs\Codeigniter\ConstrSantana\system\BaseModel.php(658): CodeIgniter\Model->insert(Array, false)
+#8 C:\xampp\htdocs\Codeigniter\ConstrSantana\app\Controllers\AlmacenEntradaController.php(95): CodeIgniter\BaseModel->save(Array)
+#9 C:\xampp\htdocs\Codeigniter\ConstrSantana\system\CodeIgniter.php(832): App\Controllers\AlmacenEntradaController->adicionarEntrada()
+#10 C:\xampp\htdocs\Codeigniter\ConstrSantana\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AlmacenEntradaController))
+#11 C:\xampp\htdocs\Codeigniter\ConstrSantana\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#12 C:\xampp\htdocs\Codeigniter\ConstrSantana\index.php(37): CodeIgniter\CodeIgniter->run()
+#13 {main}
+CRITICAL - 2022-08-17 20:31:51 --> Undefined array key "entrada"
+#0 C:\xampp\htdocs\Codeigniter\ConstrSantana\app\Controllers\AlmacenEntradaController.php(100): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', 'C:\\xampp\\htdocs...', 100)
+#1 C:\xampp\htdocs\Codeigniter\ConstrSantana\system\CodeIgniter.php(832): App\Controllers\AlmacenEntradaController->adicionarEntrada()
+#2 C:\xampp\htdocs\Codeigniter\ConstrSantana\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AlmacenEntradaController))
+#3 C:\xampp\htdocs\Codeigniter\ConstrSantana\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 C:\xampp\htdocs\Codeigniter\ConstrSantana\index.php(37): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2022-08-17 20:33:28 --> Trying to access array offset on value of type null
+#0 C:\xampp\htdocs\Codeigniter\ConstrSantana\app\Controllers\AlmacenEntradaController.php(32): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Trying to acces...', 'C:\\xampp\\htdocs...', 32)
+#1 C:\xampp\htdocs\Codeigniter\ConstrSantana\system\CodeIgniter.php(832): App\Controllers\AlmacenEntradaController->index()
+#2 C:\xampp\htdocs\Codeigniter\ConstrSantana\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AlmacenEntradaController))
+#3 C:\xampp\htdocs\Codeigniter\ConstrSantana\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 C:\xampp\htdocs\Codeigniter\ConstrSantana\index.php(37): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2022-08-17 20:37:33 --> Invalid file: AlmacenEntradasViews.php
+#0 C:\xampp\htdocs\Codeigniter\ConstrSantana\system\View\View.php(198): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('AlmacenEntradas...')
+#1 C:\xampp\htdocs\Codeigniter\ConstrSantana\system\Common.php(1089): CodeIgniter\View\View->render('AlmacenEntradas...', Array, true)
+#2 C:\xampp\htdocs\Codeigniter\ConstrSantana\app\Controllers\AlmacenEntradaController.php(37): view('AlmacenEntradas...', Array)
+#3 C:\xampp\htdocs\Codeigniter\ConstrSantana\system\CodeIgniter.php(832): App\Controllers\AlmacenEntradaController->index()
+#4 C:\xampp\htdocs\Codeigniter\ConstrSantana\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AlmacenEntradaController))
+#5 C:\xampp\htdocs\Codeigniter\ConstrSantana\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 C:\xampp\htdocs\Codeigniter\ConstrSantana\index.php(37): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2022-08-17 21:16:04 --> Undefined variable $obrasList
+#0 C:\xampp\htdocs\Codeigniter\ConstrSantana\app\Views\AlmacenEntradaViews.php(51): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined varia...', 'C:\\xampp\\htdocs...', 51)
+#1 C:\xampp\htdocs\Codeigniter\ConstrSantana\system\View\View.php(210): include('C:\\xampp\\htdocs...')
+#2 C:\xampp\htdocs\Codeigniter\ConstrSantana\system\View\View.php(213): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#3 C:\xampp\htdocs\Codeigniter\ConstrSantana\system\Common.php(1089): CodeIgniter\View\View->render('AlmacenEntradaV...', Array, true)
+#4 C:\xampp\htdocs\Codeigniter\ConstrSantana\app\Controllers\AlmacenEntradaController.php(37): view('AlmacenEntradaV...', Array)
+#5 C:\xampp\htdocs\Codeigniter\ConstrSantana\system\CodeIgniter.php(832): App\Controllers\AlmacenEntradaController->index()
+#6 C:\xampp\htdocs\Codeigniter\ConstrSantana\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AlmacenEntradaController))
+#7 C:\xampp\htdocs\Codeigniter\ConstrSantana\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\Codeigniter\ConstrSantana\index.php(37): CodeIgniter\CodeIgniter->run()
+#9 {main}

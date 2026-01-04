@@ -1,0 +1,46 @@
+CRITICAL - 2022-05-26 16:58:54 --> Undefined variable $sessionLoginRol
+#0 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\app\Views\Includes\sidenav.php(62): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined varia...', 'C:\\xampp\\htdocs...', 62)
+#1 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\app\Views\SeguridadPerfilViews.php(3): include('C:\\xampp\\htdocs...')
+#2 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\View\View.php(210): include('C:\\xampp\\htdocs...')
+#3 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\View\View.php(213): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#4 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\Common.php(1089): CodeIgniter\View\View->render('SeguridadPerfil...', Array, true)
+#5 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\app\Controllers\SeguridadUsuarioController.php(177): view('SeguridadPerfil...', Array)
+#6 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\CodeIgniter.php(832): App\Controllers\SeguridadUsuarioController->perfil()
+#7 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\SeguridadUsuarioController))
+#8 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\index.php(37): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2022-05-26 16:59:52 --> Illegal offset type
+#0 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\app\Controllers\SeguridadUsuarioController.php(151): CodeIgniter\Session\Session->set(Object(App\Models\SeguridadUsuarioModel))
+#1 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\CodeIgniter.php(832): App\Controllers\SeguridadUsuarioController->entrarUsuario()
+#2 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\SeguridadUsuarioController))
+#3 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\index.php(37): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2022-05-26 17:00:55 --> Illegal offset type
+#0 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\app\Controllers\SeguridadUsuarioController.php(151): CodeIgniter\Session\Session->set(Object(App\Models\SeguridadUsuarioModel))
+#1 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\CodeIgniter.php(832): App\Controllers\SeguridadUsuarioController->entrarUsuario()
+#2 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\SeguridadUsuarioController))
+#3 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\index.php(37): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2022-05-26 17:02:37 --> Illegal offset type
+#0 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\app\Controllers\SeguridadUsuarioController.php(151): CodeIgniter\Session\Session->set(Object(App\Models\SeguridadUsuarioModel))
+#1 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\CodeIgniter.php(832): App\Controllers\SeguridadUsuarioController->entrarUsuario()
+#2 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\SeguridadUsuarioController))
+#3 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\index.php(37): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2022-05-26 17:06:09 --> Illegal offset type
+#0 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\app\Controllers\SeguridadUsuarioController.php(151): CodeIgniter\Session\Session->set(Object(App\Models\SeguridadRolModel))
+#1 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\CodeIgniter.php(832): App\Controllers\SeguridadUsuarioController->entrarUsuario()
+#2 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\SeguridadUsuarioController))
+#3 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\index.php(37): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2022-05-26 17:12:23 --> Cannot use object of type App\Models\SeguridadRolModel as array
+#0 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\CodeIgniter.php(832): App\Controllers\SeguridadUsuarioController->entrarUsuario()
+#1 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\SeguridadUsuarioController))
+#2 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#3 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\index.php(37): CodeIgniter\CodeIgniter->run()
+#4 {main}

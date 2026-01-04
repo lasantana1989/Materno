@@ -1,0 +1,51 @@
+CRITICAL - 2022-08-21 12:11:11 --> Call to a member function where() on null
+#0 C:\xampp\htdocs\Codeigniter\ConstrSantana\system\CodeIgniter.php(832): App\Controllers\AlmacenSalidaController->addFormulario()
+#1 C:\xampp\htdocs\Codeigniter\ConstrSantana\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AlmacenSalidaController))
+#2 C:\xampp\htdocs\Codeigniter\ConstrSantana\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#3 C:\xampp\htdocs\Codeigniter\ConstrSantana\index.php(37): CodeIgniter\CodeIgniter->run()
+#4 {main}
+CRITICAL - 2022-08-21 12:12:10 --> Call to a member function where() on null
+#0 C:\xampp\htdocs\Codeigniter\ConstrSantana\system\CodeIgniter.php(832): App\Controllers\AlmacenSalidaController->addFormulario()
+#1 C:\xampp\htdocs\Codeigniter\ConstrSantana\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AlmacenSalidaController))
+#2 C:\xampp\htdocs\Codeigniter\ConstrSantana\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#3 C:\xampp\htdocs\Codeigniter\ConstrSantana\index.php(37): CodeIgniter\CodeIgniter->run()
+#4 {main}
+CRITICAL - 2022-08-21 12:12:58 --> Call to a member function where() on null
+#0 C:\xampp\htdocs\Codeigniter\ConstrSantana\system\CodeIgniter.php(832): App\Controllers\AlmacenSalidaController->addFormulario()
+#1 C:\xampp\htdocs\Codeigniter\ConstrSantana\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AlmacenSalidaController))
+#2 C:\xampp\htdocs\Codeigniter\ConstrSantana\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#3 C:\xampp\htdocs\Codeigniter\ConstrSantana\index.php(37): CodeIgniter\CodeIgniter->run()
+#4 {main}
+CRITICAL - 2022-08-21 12:14:12 --> Call to a member function where() on null
+#0 C:\xampp\htdocs\Codeigniter\ConstrSantana\system\CodeIgniter.php(832): App\Controllers\AlmacenSalidaController->addFormulario()
+#1 C:\xampp\htdocs\Codeigniter\ConstrSantana\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AlmacenSalidaController))
+#2 C:\xampp\htdocs\Codeigniter\ConstrSantana\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#3 C:\xampp\htdocs\Codeigniter\ConstrSantana\index.php(37): CodeIgniter\CodeIgniter->run()
+#4 {main}
+CRITICAL - 2022-08-21 13:12:31 --> Invalid file: AlmacenSalidaViews.php
+#0 C:\xampp\htdocs\Codeigniter\ConstrSantana\system\View\View.php(198): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('AlmacenSalidaVi...')
+#1 C:\xampp\htdocs\Codeigniter\ConstrSantana\system\Common.php(1089): CodeIgniter\View\View->render('AlmacenSalidaVi...', Array, true)
+#2 C:\xampp\htdocs\Codeigniter\ConstrSantana\app\Controllers\AlmacenSalidaController.php(40): view('AlmacenSalidaVi...', Array)
+#3 C:\xampp\htdocs\Codeigniter\ConstrSantana\system\CodeIgniter.php(832): App\Controllers\AlmacenSalidaController->index()
+#4 C:\xampp\htdocs\Codeigniter\ConstrSantana\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AlmacenSalidaController))
+#5 C:\xampp\htdocs\Codeigniter\ConstrSantana\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 C:\xampp\htdocs\Codeigniter\ConstrSantana\index.php(37): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2022-08-21 13:29:51 --> Undefined variable $salidasList
+#0 C:\xampp\htdocs\Codeigniter\ConstrSantana\app\Views\AlmacenSalidaEliminadosViews.php(48): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined varia...', 'C:\\xampp\\htdocs...', 48)
+#1 C:\xampp\htdocs\Codeigniter\ConstrSantana\system\View\View.php(210): include('C:\\xampp\\htdocs...')
+#2 C:\xampp\htdocs\Codeigniter\ConstrSantana\system\View\View.php(213): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#3 C:\xampp\htdocs\Codeigniter\ConstrSantana\system\Common.php(1089): CodeIgniter\View\View->render('AlmacenSalidaEl...', Array, true)
+#4 C:\xampp\htdocs\Codeigniter\ConstrSantana\app\Controllers\AlmacenSalidaController.php(58): view('AlmacenSalidaEl...', Array)
+#5 C:\xampp\htdocs\Codeigniter\ConstrSantana\system\CodeIgniter.php(832): App\Controllers\AlmacenSalidaController->eliminados()
+#6 C:\xampp\htdocs\Codeigniter\ConstrSantana\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AlmacenSalidaController))
+#7 C:\xampp\htdocs\Codeigniter\ConstrSantana\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\Codeigniter\ConstrSantana\index.php(37): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2022-08-21 18:44:12 --> Trying to access array offset on value of type null
+#0 C:\xampp\htdocs\Codeigniter\ConstrSantana\app\Controllers\AlmacenSalidaController.php(132): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Trying to acces...', 'C:\\xampp\\htdocs...', 132)
+#1 C:\xampp\htdocs\Codeigniter\ConstrSantana\system\CodeIgniter.php(832): App\Controllers\AlmacenSalidaController->editarFormulario()
+#2 C:\xampp\htdocs\Codeigniter\ConstrSantana\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AlmacenSalidaController))
+#3 C:\xampp\htdocs\Codeigniter\ConstrSantana\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 C:\xampp\htdocs\Codeigniter\ConstrSantana\index.php(37): CodeIgniter\CodeIgniter->run()
+#5 {main}

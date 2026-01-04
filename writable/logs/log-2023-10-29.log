@@ -1,0 +1,146 @@
+ERROR - 2023-10-29 18:47:20 --> Table 'serviciogeneral.institucion' doesn't exist
+CRITICAL - 2023-10-29 18:47:20 --> Table 'serviciogeneral.institucion' doesn't exist
+#0 C:\xampp\htdocs\Codeigniter\ServicioGeneral\system\Database\MySQLi\Connection.php(292): mysqli->query('SELECT 1\nFROM `...', 0)
+#1 C:\xampp\htdocs\Codeigniter\ServicioGeneral\system\Database\BaseConnection.php(670): CodeIgniter\Database\MySQLi\Connection->execute('SELECT 1\nFROM `...')
+#2 C:\xampp\htdocs\Codeigniter\ServicioGeneral\system\Database\BaseConnection.php(598): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT 1\nFROM `...')
+#3 C:\xampp\htdocs\Codeigniter\ServicioGeneral\system\Database\BaseBuilder.php(1455): CodeIgniter\Database\BaseConnection->query('SELECT 1\nFROM `...', Array, false)
+#4 C:\xampp\htdocs\Codeigniter\ServicioGeneral\system\Validation\Rules.php(142): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\Codeigniter\ServicioGeneral\system\Validation\Validation.php(292): CodeIgniter\Validation\Rules->is_unique('41', 'codigo', Array, NULL)
+#6 C:\xampp\htdocs\Codeigniter\ServicioGeneral\system\Validation\Validation.php(157): CodeIgniter\Validation\Validation->processRules('codigo', 'codigo', '41', Array, Array)
+#7 C:\xampp\htdocs\Codeigniter\ServicioGeneral\system\BaseModel.php(1347): CodeIgniter\Validation\Validation->run(Array, NULL, NULL)
+#8 C:\xampp\htdocs\Codeigniter\ServicioGeneral\system\BaseModel.php(707): CodeIgniter\BaseModel->validate(Array)
+#9 C:\xampp\htdocs\Codeigniter\ServicioGeneral\system\Model.php(625): CodeIgniter\BaseModel->insert(Array, false)
+#10 C:\xampp\htdocs\Codeigniter\ServicioGeneral\system\BaseModel.php(658): CodeIgniter\Model->insert(Array, false)
+#11 C:\xampp\htdocs\Codeigniter\ServicioGeneral\app\Controllers\GeneralInstitucionController.php(90): CodeIgniter\BaseModel->save(Array)
+#12 C:\xampp\htdocs\Codeigniter\ServicioGeneral\system\CodeIgniter.php(832): App\Controllers\GeneralInstitucionController->adicionarInstitucion()
+#13 C:\xampp\htdocs\Codeigniter\ServicioGeneral\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\GeneralInstitucionController))
+#14 C:\xampp\htdocs\Codeigniter\ServicioGeneral\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#15 C:\xampp\htdocs\Codeigniter\ServicioGeneral\index.php(37): CodeIgniter\CodeIgniter->run()
+#16 {main}
+ERROR - 2023-10-29 18:48:45 --> Table 'serviciogeneral.institucion' doesn't exist
+CRITICAL - 2023-10-29 18:48:45 --> Table 'serviciogeneral.institucion' doesn't exist
+#0 C:\xampp\htdocs\Codeigniter\ServicioGeneral\system\Database\MySQLi\Connection.php(292): mysqli->query('SELECT 1\nFROM `...', 0)
+#1 C:\xampp\htdocs\Codeigniter\ServicioGeneral\system\Database\BaseConnection.php(670): CodeIgniter\Database\MySQLi\Connection->execute('SELECT 1\nFROM `...')
+#2 C:\xampp\htdocs\Codeigniter\ServicioGeneral\system\Database\BaseConnection.php(598): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT 1\nFROM `...')
+#3 C:\xampp\htdocs\Codeigniter\ServicioGeneral\system\Database\BaseBuilder.php(1455): CodeIgniter\Database\BaseConnection->query('SELECT 1\nFROM `...', Array, false)
+#4 C:\xampp\htdocs\Codeigniter\ServicioGeneral\system\Validation\Rules.php(142): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\Codeigniter\ServicioGeneral\system\Validation\Validation.php(292): CodeIgniter\Validation\Rules->is_unique('41', 'codigo', Array, NULL)
+#6 C:\xampp\htdocs\Codeigniter\ServicioGeneral\system\Validation\Validation.php(157): CodeIgniter\Validation\Validation->processRules('codigo', 'codigo', '41', Array, Array)
+#7 C:\xampp\htdocs\Codeigniter\ServicioGeneral\system\BaseModel.php(1347): CodeIgniter\Validation\Validation->run(Array, NULL, NULL)
+#8 C:\xampp\htdocs\Codeigniter\ServicioGeneral\system\BaseModel.php(707): CodeIgniter\BaseModel->validate(Array)
+#9 C:\xampp\htdocs\Codeigniter\ServicioGeneral\system\Model.php(625): CodeIgniter\BaseModel->insert(Array, false)
+#10 C:\xampp\htdocs\Codeigniter\ServicioGeneral\system\BaseModel.php(658): CodeIgniter\Model->insert(Array, false)
+#11 C:\xampp\htdocs\Codeigniter\ServicioGeneral\app\Controllers\GeneralInstitucionController.php(90): CodeIgniter\BaseModel->save(Array)
+#12 C:\xampp\htdocs\Codeigniter\ServicioGeneral\system\CodeIgniter.php(832): App\Controllers\GeneralInstitucionController->adicionarInstitucion()
+#13 C:\xampp\htdocs\Codeigniter\ServicioGeneral\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\GeneralInstitucionController))
+#14 C:\xampp\htdocs\Codeigniter\ServicioGeneral\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#15 C:\xampp\htdocs\Codeigniter\ServicioGeneral\index.php(37): CodeIgniter\CodeIgniter->run()
+#16 {main}
+CRITICAL - 2023-10-29 18:50:12 --> Undefined variable $consejoList
+#0 C:\xampp\htdocs\Codeigniter\ServicioGeneral\app\Views\GeneralInstitucion_add_form.php(61): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined varia...', 'C:\\xampp\\htdocs...', 61)
+#1 C:\xampp\htdocs\Codeigniter\ServicioGeneral\system\View\View.php(210): include('C:\\xampp\\htdocs...')
+#2 C:\xampp\htdocs\Codeigniter\ServicioGeneral\system\View\View.php(213): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#3 C:\xampp\htdocs\Codeigniter\ServicioGeneral\system\Common.php(1089): CodeIgniter\View\View->render('GeneralInstituc...', Array, true)
+#4 C:\xampp\htdocs\Codeigniter\ServicioGeneral\app\Controllers\GeneralInstitucionController.php(94): view('GeneralInstituc...', Array)
+#5 C:\xampp\htdocs\Codeigniter\ServicioGeneral\system\CodeIgniter.php(832): App\Controllers\GeneralInstitucionController->adicionarInstitucion()
+#6 C:\xampp\htdocs\Codeigniter\ServicioGeneral\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\GeneralInstitucionController))
+#7 C:\xampp\htdocs\Codeigniter\ServicioGeneral\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\Codeigniter\ServicioGeneral\index.php(37): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2023-10-29 18:52:23 --> Undefined variable $consejoList
+#0 C:\xampp\htdocs\Codeigniter\ServicioGeneral\app\Views\GeneralInstitucion_add_form.php(61): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined varia...', 'C:\\xampp\\htdocs...', 61)
+#1 C:\xampp\htdocs\Codeigniter\ServicioGeneral\system\View\View.php(210): include('C:\\xampp\\htdocs...')
+#2 C:\xampp\htdocs\Codeigniter\ServicioGeneral\system\View\View.php(213): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#3 C:\xampp\htdocs\Codeigniter\ServicioGeneral\system\Common.php(1089): CodeIgniter\View\View->render('GeneralInstituc...', Array, true)
+#4 C:\xampp\htdocs\Codeigniter\ServicioGeneral\app\Controllers\GeneralInstitucionController.php(94): view('GeneralInstituc...', Array)
+#5 C:\xampp\htdocs\Codeigniter\ServicioGeneral\system\CodeIgniter.php(832): App\Controllers\GeneralInstitucionController->adicionarInstitucion()
+#6 C:\xampp\htdocs\Codeigniter\ServicioGeneral\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\GeneralInstitucionController))
+#7 C:\xampp\htdocs\Codeigniter\ServicioGeneral\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\Codeigniter\ServicioGeneral\index.php(37): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2023-10-29 18:56:04 --> Undefined array key 1
+#0 C:\xampp\htdocs\Codeigniter\ServicioGeneral\app\Controllers\GeneralInstitucionController.php(28): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', 'C:\\xampp\\htdocs...', 28)
+#1 C:\xampp\htdocs\Codeigniter\ServicioGeneral\system\CodeIgniter.php(832): App\Controllers\GeneralInstitucionController->index()
+#2 C:\xampp\htdocs\Codeigniter\ServicioGeneral\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\GeneralInstitucionController))
+#3 C:\xampp\htdocs\Codeigniter\ServicioGeneral\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 C:\xampp\htdocs\Codeigniter\ServicioGeneral\index.php(37): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2023-10-29 20:23:03 --> Undefined array key 1
+#0 C:\xampp\htdocs\Codeigniter\ServicioGeneral\app\Controllers\GeneralInstitucionController.php(28): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', 'C:\\xampp\\htdocs...', 28)
+#1 C:\xampp\htdocs\Codeigniter\ServicioGeneral\system\CodeIgniter.php(832): App\Controllers\GeneralInstitucionController->index()
+#2 C:\xampp\htdocs\Codeigniter\ServicioGeneral\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\GeneralInstitucionController))
+#3 C:\xampp\htdocs\Codeigniter\ServicioGeneral\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 C:\xampp\htdocs\Codeigniter\ServicioGeneral\index.php(37): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2023-10-29 20:23:16 --> Undefined array key 1
+#0 C:\xampp\htdocs\Codeigniter\ServicioGeneral\app\Controllers\GeneralInstitucionController.php(28): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', 'C:\\xampp\\htdocs...', 28)
+#1 C:\xampp\htdocs\Codeigniter\ServicioGeneral\system\CodeIgniter.php(832): App\Controllers\GeneralInstitucionController->index()
+#2 C:\xampp\htdocs\Codeigniter\ServicioGeneral\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\GeneralInstitucionController))
+#3 C:\xampp\htdocs\Codeigniter\ServicioGeneral\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 C:\xampp\htdocs\Codeigniter\ServicioGeneral\index.php(37): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2023-10-29 20:24:20 --> Undefined array key 1
+#0 C:\xampp\htdocs\Codeigniter\ServicioGeneral\app\Controllers\GeneralInstitucionController.php(29): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', 'C:\\xampp\\htdocs...', 29)
+#1 C:\xampp\htdocs\Codeigniter\ServicioGeneral\system\CodeIgniter.php(832): App\Controllers\GeneralInstitucionController->index()
+#2 C:\xampp\htdocs\Codeigniter\ServicioGeneral\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\GeneralInstitucionController))
+#3 C:\xampp\htdocs\Codeigniter\ServicioGeneral\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 C:\xampp\htdocs\Codeigniter\ServicioGeneral\index.php(37): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2023-10-29 20:29:27 --> Undefined array key 0
+#0 C:\xampp\htdocs\Codeigniter\ServicioGeneral\app\Controllers\GeneralInstitucionController.php(29): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', 'C:\\xampp\\htdocs...', 29)
+#1 C:\xampp\htdocs\Codeigniter\ServicioGeneral\system\CodeIgniter.php(832): App\Controllers\GeneralInstitucionController->index()
+#2 C:\xampp\htdocs\Codeigniter\ServicioGeneral\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\GeneralInstitucionController))
+#3 C:\xampp\htdocs\Codeigniter\ServicioGeneral\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 C:\xampp\htdocs\Codeigniter\ServicioGeneral\index.php(37): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2023-10-29 20:30:44 --> Trying to access array offset on value of type null
+#0 C:\xampp\htdocs\Codeigniter\ServicioGeneral\app\Controllers\GeneralInstitucionController.php(30): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Trying to acces...', 'C:\\xampp\\htdocs...', 30)
+#1 C:\xampp\htdocs\Codeigniter\ServicioGeneral\system\CodeIgniter.php(832): App\Controllers\GeneralInstitucionController->index()
+#2 C:\xampp\htdocs\Codeigniter\ServicioGeneral\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\GeneralInstitucionController))
+#3 C:\xampp\htdocs\Codeigniter\ServicioGeneral\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 C:\xampp\htdocs\Codeigniter\ServicioGeneral\index.php(37): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2023-10-29 20:48:44 --> Undefined array key "idconsejoPopular"
+#0 C:\xampp\htdocs\Codeigniter\ServicioGeneral\app\Controllers\GeneralInstitucionController.php(33): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', 'C:\\xampp\\htdocs...', 33)
+#1 C:\xampp\htdocs\Codeigniter\ServicioGeneral\system\CodeIgniter.php(832): App\Controllers\GeneralInstitucionController->index()
+#2 C:\xampp\htdocs\Codeigniter\ServicioGeneral\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\GeneralInstitucionController))
+#3 C:\xampp\htdocs\Codeigniter\ServicioGeneral\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 C:\xampp\htdocs\Codeigniter\ServicioGeneral\index.php(37): CodeIgniter\CodeIgniter->run()
+#5 {main}
+ERROR - 2023-10-29 20:49:13 --> Cannot add or update a child row: a foreign key constraint fails (`serviciogeneral`.`institucion`, CONSTRAINT `FK_institucion_educativa_consejo_popular` FOREIGN KEY (`id_consejoPopular`) REFERENCES `consejo_popular` (`id_consejoPopular`))
+CRITICAL - 2023-10-29 20:49:13 --> Cannot add or update a child row: a foreign key constraint fails (`serviciogeneral`.`institucion`, CONSTRAINT `FK_institucion_educativa_consejo_popular` FOREIGN KEY (`id_consejoPopular`) REFERENCES `consejo_popular` (`id_consejoPopular`))
+#0 C:\xampp\htdocs\Codeigniter\ServicioGeneral\system\Database\MySQLi\Connection.php(292): mysqli->query('UPDATE `institu...', 0)
+#1 C:\xampp\htdocs\Codeigniter\ServicioGeneral\system\Database\BaseConnection.php(670): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `institu...')
+#2 C:\xampp\htdocs\Codeigniter\ServicioGeneral\system\Database\BaseConnection.php(598): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `institu...')
+#3 C:\xampp\htdocs\Codeigniter\ServicioGeneral\system\Database\BaseBuilder.php(1913): CodeIgniter\Database\BaseConnection->query('UPDATE `institu...', Array, false)
+#4 C:\xampp\htdocs\Codeigniter\ServicioGeneral\system\Model.php(298): CodeIgniter\Database\BaseBuilder->update()
+#5 C:\xampp\htdocs\Codeigniter\ServicioGeneral\system\BaseModel.php(865): CodeIgniter\Model->doUpdate(Array, Array)
+#6 C:\xampp\htdocs\Codeigniter\ServicioGeneral\system\Model.php(651): CodeIgniter\BaseModel->update(Array, Array)
+#7 C:\xampp\htdocs\Codeigniter\ServicioGeneral\app\Controllers\GeneralConsejoController.php(60): CodeIgniter\Model->update('1', Array)
+#8 C:\xampp\htdocs\Codeigniter\ServicioGeneral\system\CodeIgniter.php(832): App\Controllers\GeneralConsejoController->borrar()
+#9 C:\xampp\htdocs\Codeigniter\ServicioGeneral\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\GeneralConsejoController))
+#10 C:\xampp\htdocs\Codeigniter\ServicioGeneral\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 C:\xampp\htdocs\Codeigniter\ServicioGeneral\index.php(37): CodeIgniter\CodeIgniter->run()
+#12 {main}
+CRITICAL - 2023-10-29 20:55:55 --> Undefined array key "id_consejo"
+#0 C:\xampp\htdocs\Codeigniter\ServicioGeneral\app\Controllers\GeneralMunicipioController.php(47): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', 'C:\\xampp\\htdocs...', 47)
+#1 C:\xampp\htdocs\Codeigniter\ServicioGeneral\system\CodeIgniter.php(832): App\Controllers\GeneralMunicipioController->borrar()
+#2 C:\xampp\htdocs\Codeigniter\ServicioGeneral\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\GeneralMunicipioController))
+#3 C:\xampp\htdocs\Codeigniter\ServicioGeneral\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 C:\xampp\htdocs\Codeigniter\ServicioGeneral\index.php(37): CodeIgniter\CodeIgniter->run()
+#5 {main}
+ERROR - 2023-10-29 20:56:32 --> Cannot add or update a child row: a foreign key constraint fails (`serviciogeneral`.`institucion`, CONSTRAINT `FK_institucion_educativa_consejo_popular` FOREIGN KEY (`id_consejoPopular`) REFERENCES `consejo_popular` (`id_consejoPopular`))
+CRITICAL - 2023-10-29 20:56:32 --> Cannot add or update a child row: a foreign key constraint fails (`serviciogeneral`.`institucion`, CONSTRAINT `FK_institucion_educativa_consejo_popular` FOREIGN KEY (`id_consejoPopular`) REFERENCES `consejo_popular` (`id_consejoPopular`))
+#0 C:\xampp\htdocs\Codeigniter\ServicioGeneral\system\Database\MySQLi\Connection.php(292): mysqli->query('UPDATE `institu...', 0)
+#1 C:\xampp\htdocs\Codeigniter\ServicioGeneral\system\Database\BaseConnection.php(670): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `institu...')
+#2 C:\xampp\htdocs\Codeigniter\ServicioGeneral\system\Database\BaseConnection.php(598): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `institu...')
+#3 C:\xampp\htdocs\Codeigniter\ServicioGeneral\system\Database\BaseBuilder.php(1913): CodeIgniter\Database\BaseConnection->query('UPDATE `institu...', Array, false)
+#4 C:\xampp\htdocs\Codeigniter\ServicioGeneral\system\Model.php(298): CodeIgniter\Database\BaseBuilder->update()
+#5 C:\xampp\htdocs\Codeigniter\ServicioGeneral\system\BaseModel.php(865): CodeIgniter\Model->doUpdate(Array, Array)
+#6 C:\xampp\htdocs\Codeigniter\ServicioGeneral\system\Model.php(651): CodeIgniter\BaseModel->update(Array, Array)
+#7 C:\xampp\htdocs\Codeigniter\ServicioGeneral\app\Controllers\GeneralMunicipioController.php(50): CodeIgniter\Model->update('1', Array)
+#8 C:\xampp\htdocs\Codeigniter\ServicioGeneral\system\CodeIgniter.php(832): App\Controllers\GeneralMunicipioController->borrar()
+#9 C:\xampp\htdocs\Codeigniter\ServicioGeneral\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\GeneralMunicipioController))
+#10 C:\xampp\htdocs\Codeigniter\ServicioGeneral\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 C:\xampp\htdocs\Codeigniter\ServicioGeneral\index.php(37): CodeIgniter\CodeIgniter->run()
+#12 {main}

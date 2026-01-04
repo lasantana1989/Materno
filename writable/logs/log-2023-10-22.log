@@ -1,0 +1,31 @@
+ERROR - 2023-10-22 15:05:45 --> Table 'serviciogeneral.municipio' doesn't exist
+CRITICAL - 2023-10-22 15:05:45 --> Table 'serviciogeneral.municipio' doesn't exist
+#0 C:\xampp\htdocs\Codeigniter\ServicioGeneral\system\Database\MySQLi\Connection.php(292): mysqli->query('SELECT *\nFROM `...', 0)
+#1 C:\xampp\htdocs\Codeigniter\ServicioGeneral\system\Database\BaseConnection.php(670): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 C:\xampp\htdocs\Codeigniter\ServicioGeneral\system\Database\BaseConnection.php(598): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 C:\xampp\htdocs\Codeigniter\ServicioGeneral\system\Database\BaseBuilder.php(1455): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 C:\xampp\htdocs\Codeigniter\ServicioGeneral\system\Model.php(183): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\Codeigniter\ServicioGeneral\system\BaseModel.php(584): CodeIgniter\Model->doFindAll(0, 0)
+#6 C:\xampp\htdocs\Codeigniter\ServicioGeneral\app\Controllers\GeneralMunicipioController.php(18): CodeIgniter\BaseModel->findAll()
+#7 C:\xampp\htdocs\Codeigniter\ServicioGeneral\system\CodeIgniter.php(832): App\Controllers\GeneralMunicipioController->index()
+#8 C:\xampp\htdocs\Codeigniter\ServicioGeneral\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\GeneralMunicipioController))
+#9 C:\xampp\htdocs\Codeigniter\ServicioGeneral\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\xampp\htdocs\Codeigniter\ServicioGeneral\index.php(37): CodeIgniter\CodeIgniter->run()
+#11 {main}
+CRITICAL - 2023-10-22 16:48:24 --> Class "App\Models\AlmacenProveedorModel" not found
+#0 C:\xampp\htdocs\Codeigniter\ServicioGeneral\system\CodeIgniter.php(809): App\Controllers\AlmacenProveedorController->__construct()
+#1 C:\xampp\htdocs\Codeigniter\ServicioGeneral\system\CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#2 C:\xampp\htdocs\Codeigniter\ServicioGeneral\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#3 C:\xampp\htdocs\Codeigniter\ServicioGeneral\index.php(37): CodeIgniter\CodeIgniter->run()
+#4 {main}
+CRITICAL - 2023-10-22 16:51:09 --> Undefined array key "id_municpio"
+#0 C:\xampp\htdocs\Codeigniter\ServicioGeneral\app\Views\GeneralMunicipioViews.php(48): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', 'C:\\xampp\\htdocs...', 48)
+#1 C:\xampp\htdocs\Codeigniter\ServicioGeneral\system\View\View.php(210): include('C:\\xampp\\htdocs...')
+#2 C:\xampp\htdocs\Codeigniter\ServicioGeneral\system\View\View.php(213): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#3 C:\xampp\htdocs\Codeigniter\ServicioGeneral\system\Common.php(1089): CodeIgniter\View\View->render('GeneralMunicipi...', Array, true)
+#4 C:\xampp\htdocs\Codeigniter\ServicioGeneral\app\Controllers\GeneralMunicipioController.php(22): view('GeneralMunicipi...', Array)
+#5 C:\xampp\htdocs\Codeigniter\ServicioGeneral\system\CodeIgniter.php(832): App\Controllers\GeneralMunicipioController->index()
+#6 C:\xampp\htdocs\Codeigniter\ServicioGeneral\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\GeneralMunicipioController))
+#7 C:\xampp\htdocs\Codeigniter\ServicioGeneral\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\Codeigniter\ServicioGeneral\index.php(37): CodeIgniter\CodeIgniter->run()
+#9 {main}

@@ -1,0 +1,31 @@
+CRITICAL - 2022-05-10 20:27:28 --> Call to a member function listErrors() on array
+#0 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\View\View.php(210): include()
+#1 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\View\View.php(213): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#2 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\Common.php(1089): CodeIgniter\View\View->render('Seguridad_rol_e...', Array, true)
+#3 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\app\Controllers\SeguridadRolController.php(135): view('Seguridad_rol_e...', Array)
+#4 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\CodeIgniter.php(832): App\Controllers\SeguridadRolController->editarRol()
+#5 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\SeguridadRolController))
+#6 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\index.php(37): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2022-05-10 20:28:21 --> Call to a member function listErrors() on array
+#0 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\View\View.php(210): include()
+#1 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\View\View.php(213): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#2 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\Common.php(1089): CodeIgniter\View\View->render('Seguridad_rol_e...', Array, true)
+#3 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\app\Controllers\SeguridadRolController.php(135): view('Seguridad_rol_e...', Array)
+#4 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\CodeIgniter.php(832): App\Controllers\SeguridadRolController->editarRol()
+#5 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\SeguridadRolController))
+#6 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\index.php(37): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2022-05-10 20:28:58 --> Array to string conversion
+#0 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\app\Views\Seguridad_rol_edt_form.php(17): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Array to string...', 'C:\\xampp\\htdocs...', 17)
+#1 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\View\View.php(210): include('C:\\xampp\\htdocs...')
+#2 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\View\View.php(213): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#3 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\Common.php(1089): CodeIgniter\View\View->render('Seguridad_rol_e...', Array, true)
+#4 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\app\Controllers\SeguridadRolController.php(135): view('Seguridad_rol_e...', Array)
+#5 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\CodeIgniter.php(832): App\Controllers\SeguridadRolController->editarRol()
+#6 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\SeguridadRolController))
+#7 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\index.php(37): CodeIgniter\CodeIgniter->run()
+#9 {main}

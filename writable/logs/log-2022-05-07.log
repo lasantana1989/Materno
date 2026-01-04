@@ -1,0 +1,11 @@
+CRITICAL - 2022-05-07 08:36:10 --> Undefined variable $usersList
+#0 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\app\Views\SeguridadUsuarioViews.php(42): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined varia...', 'C:\\xampp\\htdocs...', 42)
+#1 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\View\View.php(210): include('C:\\xampp\\htdocs...')
+#2 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\View\View.php(213): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#3 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\Common.php(1089): CodeIgniter\View\View->render('SeguridadUsuari...', Array, true)
+#4 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\app\Controllers\SeguridadUsuarioController.php(135): view('SeguridadUsuari...', Array)
+#5 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\CodeIgniter.php(832): App\Controllers\SeguridadUsuarioController->loginMostrar()
+#6 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\SeguridadUsuarioController))
+#7 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\index.php(37): CodeIgniter\CodeIgniter->run()
+#9 {main}

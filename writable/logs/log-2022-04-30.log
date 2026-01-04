@@ -1,0 +1,46 @@
+CRITICAL - 2022-04-30 08:35:27 --> CodeIgniter\Validation\Rules::is_unique(): Argument #2 ($field) must be of type string, null given, called in C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\Validation\Validation.php on line 291
+#0 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\Validation\Validation.php(291): CodeIgniter\Validation\Rules->is_unique('gestor', NULL)
+#1 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\Validation\Validation.php(157): CodeIgniter\Validation\Validation->processRules('nombre', 'nombre', 'gestor', Array, Array)
+#2 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\BaseModel.php(1347): CodeIgniter\Validation\Validation->run(Array, NULL, NULL)
+#3 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\BaseModel.php(707): CodeIgniter\BaseModel->validate(Array)
+#4 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\Model.php(625): CodeIgniter\BaseModel->insert(Array, true)
+#5 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\app\Controllers\SeguridadRolController.php(32): CodeIgniter\Model->insert(Array)
+#6 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\CodeIgniter.php(832): App\Controllers\SeguridadRolController->adicionarRol()
+#7 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\SeguridadRolController))
+#8 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\index.php(37): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2022-04-30 08:37:05 --> require is not a valid rule.
+#0 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\Validation\Validation.php(300): CodeIgniter\Validation\Exceptions\ValidationException::forRuleNotFound('require')
+#1 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\Validation\Validation.php(157): CodeIgniter\Validation\Validation->processRules('nivel_gestion', 'nivel_gestion', 'Administrador', Array, Array)
+#2 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\BaseModel.php(1347): CodeIgniter\Validation\Validation->run(Array, NULL, NULL)
+#3 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\BaseModel.php(707): CodeIgniter\BaseModel->validate(Array)
+#4 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\Model.php(625): CodeIgniter\BaseModel->insert(Array, true)
+#5 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\app\Controllers\SeguridadRolController.php(32): CodeIgniter\Model->insert(Array)
+#6 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\CodeIgniter.php(832): App\Controllers\SeguridadRolController->adicionarRol()
+#7 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\SeguridadRolController))
+#8 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\index.php(37): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2022-04-30 18:19:44 --> Undefined variable $paginador
+#0 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\app\Views\SeguridadRolViews.php(45): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined varia...', 'C:\\xampp\\htdocs...', 45)
+#1 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\View\View.php(210): include('C:\\xampp\\htdocs...')
+#2 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\View\View.php(213): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#3 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\Common.php(1089): CodeIgniter\View\View->render('SeguridadRolVie...', Array, true)
+#4 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\app\Controllers\SeguridadRolController.php(45): view('SeguridadRolVie...', Array)
+#5 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\CodeIgniter.php(832): App\Controllers\SeguridadRolController->borrar()
+#6 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\SeguridadRolController))
+#7 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\index.php(37): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2022-04-30 18:22:07 --> Undefined variable $paginador
+#0 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\app\Views\SeguridadRolViews.php(45): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined varia...', 'C:\\xampp\\htdocs...', 45)
+#1 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\View\View.php(210): include('C:\\xampp\\htdocs...')
+#2 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\View\View.php(213): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#3 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\Common.php(1089): CodeIgniter\View\View->render('SeguridadRolVie...', Array, true)
+#4 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\app\Controllers\SeguridadRolController.php(42): view('SeguridadRolVie...', Array)
+#5 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\CodeIgniter.php(832): App\Controllers\SeguridadRolController->borrar()
+#6 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\SeguridadRolController))
+#7 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\index.php(37): CodeIgniter\CodeIgniter->run()
+#9 {main}

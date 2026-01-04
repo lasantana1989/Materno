@@ -1,0 +1,35 @@
+CRITICAL - 2025-11-22 16:05:02 --> Undefined array key "password"
+#0 /var/www/html/Materno/app/Controllers/SeguridadUsuarioController.php(109): CodeIgniter\Debug\Exceptions->errorHandler()
+#1 /var/www/html/Materno/system/CodeIgniter.php(832): App\Controllers\SeguridadUsuarioController->update()
+#2 /var/www/html/Materno/system/CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController()
+#3 /var/www/html/Materno/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#4 /var/www/html/Materno/index.php(37): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2025-11-22 19:44:46 --> Undefined array key "password"
+#0 /var/www/html/Materno/app/Controllers/SeguridadUsuarioController.php(109): CodeIgniter\Debug\Exceptions->errorHandler()
+#1 /var/www/html/Materno/system/CodeIgniter.php(832): App\Controllers\SeguridadUsuarioController->update()
+#2 /var/www/html/Materno/system/CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController()
+#3 /var/www/html/Materno/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#4 /var/www/html/Materno/index.php(37): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2025-11-22 20:14:02 --> Undefined array key "password"
+#0 /var/www/html/Materno/app/Controllers/SeguridadUsuarioController.php(109): CodeIgniter\Debug\Exceptions->errorHandler()
+#1 /var/www/html/Materno/system/CodeIgniter.php(832): App\Controllers\SeguridadUsuarioController->update()
+#2 /var/www/html/Materno/system/CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController()
+#3 /var/www/html/Materno/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#4 /var/www/html/Materno/index.php(37): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2025-11-22 20:14:38 --> Undefined array key "password"
+#0 /var/www/html/Materno/app/Controllers/SeguridadUsuarioController.php(109): CodeIgniter\Debug\Exceptions->errorHandler()
+#1 /var/www/html/Materno/system/CodeIgniter.php(832): App\Controllers\SeguridadUsuarioController->update()
+#2 /var/www/html/Materno/system/CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController()
+#3 /var/www/html/Materno/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#4 /var/www/html/Materno/index.php(37): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2025-11-22 21:39:16 --> Undefined array key "password"
+#0 /var/www/html/Materno/app/Controllers/SeguridadUsuarioController.php(109): CodeIgniter\Debug\Exceptions->errorHandler()
+#1 /var/www/html/Materno/system/CodeIgniter.php(832): App\Controllers\SeguridadUsuarioController->update()
+#2 /var/www/html/Materno/system/CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController()
+#3 /var/www/html/Materno/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#4 /var/www/html/Materno/index.php(37): CodeIgniter\CodeIgniter->run()
+#5 {main}

@@ -1,0 +1,14 @@
+ERROR - 2025-05-20 21:06:54 --> Table 'materno.usuario' doesn't exist
+CRITICAL - 2025-05-20 21:06:54 --> Table 'materno.usuario' doesn't exist
+#0 /var/www/html/Materno/system/Database/MySQLi/Connection.php(292): mysqli->query()
+#1 /var/www/html/Materno/system/Database/BaseConnection.php(670): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 /var/www/html/Materno/system/Database/BaseConnection.php(598): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 /var/www/html/Materno/system/Database/BaseBuilder.php(1455): CodeIgniter\Database\BaseConnection->query()
+#4 /var/www/html/Materno/system/Model.php(210): CodeIgniter\Database\BaseBuilder->get()
+#5 /var/www/html/Materno/system/BaseModel.php(622): CodeIgniter\Model->doFirst()
+#6 /var/www/html/Materno/app/Controllers/SeguridadUsuarioController.php(200): CodeIgniter\BaseModel->first()
+#7 /var/www/html/Materno/system/CodeIgniter.php(832): App\Controllers\SeguridadUsuarioController->login()
+#8 /var/www/html/Materno/system/CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController()
+#9 /var/www/html/Materno/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#10 /var/www/html/Materno/index.php(37): CodeIgniter\CodeIgniter->run()
+#11 {main}

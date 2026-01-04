@@ -1,0 +1,25 @@
+CRITICAL - 2023-11-18 16:35:16 --> Undefined array key "nombre"
+#0 C:\xampp\htdocs\Codeigniter\ServicioGeneral\app\Views\GeneralTrabajador_add_form.php(18): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', 'C:\\xampp\\htdocs...', 18)
+#1 C:\xampp\htdocs\Codeigniter\ServicioGeneral\system\View\View.php(210): include('C:\\xampp\\htdocs...')
+#2 C:\xampp\htdocs\Codeigniter\ServicioGeneral\system\View\View.php(213): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#3 C:\xampp\htdocs\Codeigniter\ServicioGeneral\system\Common.php(1089): CodeIgniter\View\View->render('GeneralTrabajad...', Array, true)
+#4 C:\xampp\htdocs\Codeigniter\ServicioGeneral\app\Controllers\GeneralTrabajadorController.php(70): view('GeneralTrabajad...', Array)
+#5 C:\xampp\htdocs\Codeigniter\ServicioGeneral\system\CodeIgniter.php(832): App\Controllers\GeneralTrabajadorController->addFormulario()
+#6 C:\xampp\htdocs\Codeigniter\ServicioGeneral\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\GeneralTrabajadorController))
+#7 C:\xampp\htdocs\Codeigniter\ServicioGeneral\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\Codeigniter\ServicioGeneral\index.php(37): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2023-11-18 17:37:00 --> Undefined array key "id_institucion"
+#0 C:\xampp\htdocs\Codeigniter\ServicioGeneral\app\Controllers\GeneralTrabajadorController.php(55): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', 'C:\\xampp\\htdocs...', 55)
+#1 C:\xampp\htdocs\Codeigniter\ServicioGeneral\system\CodeIgniter.php(832): App\Controllers\GeneralTrabajadorController->borrar()
+#2 C:\xampp\htdocs\Codeigniter\ServicioGeneral\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\GeneralTrabajadorController))
+#3 C:\xampp\htdocs\Codeigniter\ServicioGeneral\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 C:\xampp\htdocs\Codeigniter\ServicioGeneral\index.php(37): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2023-11-18 17:38:09 --> Undefined array key "id_institucion"
+#0 C:\xampp\htdocs\Codeigniter\ServicioGeneral\app\Controllers\GeneralTrabajadorController.php(64): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', 'C:\\xampp\\htdocs...', 64)
+#1 C:\xampp\htdocs\Codeigniter\ServicioGeneral\system\CodeIgniter.php(832): App\Controllers\GeneralTrabajadorController->reingresar()
+#2 C:\xampp\htdocs\Codeigniter\ServicioGeneral\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\GeneralTrabajadorController))
+#3 C:\xampp\htdocs\Codeigniter\ServicioGeneral\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 C:\xampp\htdocs\Codeigniter\ServicioGeneral\index.php(37): CodeIgniter\CodeIgniter->run()
+#5 {main}

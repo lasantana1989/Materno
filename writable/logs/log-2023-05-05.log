@@ -1,0 +1,29 @@
+CRITICAL - 2023-05-05 17:16:21 --> Call to undefined function CodeIgniter\locale_set_default()
+#0 C:\xampp\htdocs\Codeigniter\Almacen\system\bootstrap.php(146): CodeIgniter\CodeIgniter->initialize()
+#1 C:\xampp\htdocs\Codeigniter\Almacen\index.php(28): require('C:\\xampp\\htdocs...')
+#2 {main}
+CRITICAL - 2023-05-05 17:23:33 --> Trying to access array offset on value of type null
+#0 C:\xampp\htdocs\Codeigniter\Almacen\app\Controllers\SeguridadUsuarioController.php(197): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Trying to acces...', 'C:\\xampp\\htdocs...', 197)
+#1 C:\xampp\htdocs\Codeigniter\Almacen\system\CodeIgniter.php(832): App\Controllers\SeguridadUsuarioController->perfil()
+#2 C:\xampp\htdocs\Codeigniter\Almacen\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\SeguridadUsuarioController))
+#3 C:\xampp\htdocs\Codeigniter\Almacen\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 C:\xampp\htdocs\Codeigniter\Almacen\index.php(37): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2023-05-05 17:56:32 --> Invalid file: GeneralInstitucionEliminadasViews.php
+#0 C:\xampp\htdocs\Codeigniter\Almacen\system\View\View.php(198): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('GeneralInstituc...')
+#1 C:\xampp\htdocs\Codeigniter\Almacen\system\Common.php(1089): CodeIgniter\View\View->render('GeneralInstituc...', Array, true)
+#2 C:\xampp\htdocs\Codeigniter\Almacen\app\Controllers\GeneralInstitucionController.php(39): view('GeneralInstituc...', Array)
+#3 C:\xampp\htdocs\Codeigniter\Almacen\system\CodeIgniter.php(832): App\Controllers\GeneralInstitucionController->eliminados()
+#4 C:\xampp\htdocs\Codeigniter\Almacen\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\GeneralInstitucionController))
+#5 C:\xampp\htdocs\Codeigniter\Almacen\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 C:\xampp\htdocs\Codeigniter\Almacen\index.php(37): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2023-05-05 17:57:29 --> Invalid file: GeneralInstitucionEliminadasViews.php
+#0 C:\xampp\htdocs\Codeigniter\Almacen\system\View\View.php(198): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('GeneralInstituc...')
+#1 C:\xampp\htdocs\Codeigniter\Almacen\system\Common.php(1089): CodeIgniter\View\View->render('GeneralInstituc...', Array, true)
+#2 C:\xampp\htdocs\Codeigniter\Almacen\app\Controllers\GeneralInstitucionController.php(39): view('GeneralInstituc...', Array)
+#3 C:\xampp\htdocs\Codeigniter\Almacen\system\CodeIgniter.php(832): App\Controllers\GeneralInstitucionController->eliminados()
+#4 C:\xampp\htdocs\Codeigniter\Almacen\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\GeneralInstitucionController))
+#5 C:\xampp\htdocs\Codeigniter\Almacen\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 C:\xampp\htdocs\Codeigniter\Almacen\index.php(37): CodeIgniter\CodeIgniter->run()
+#7 {main}

@@ -1,0 +1,21 @@
+ERROR - 2025-01-02 18:45:42 --> Cannot delete or update a parent row: a foreign key constraint fails (`materno`.`permiso_rol`, CONSTRAINT `FK_permiso_rol_rol` FOREIGN KEY (`id_rol`) REFERENCES `rol` (`id_rol`))
+CRITICAL - 2025-01-02 18:45:42 --> Cannot delete or update a parent row: a foreign key constraint fails (`materno`.`permiso_rol`, CONSTRAINT `FK_permiso_rol_rol` FOREIGN KEY (`id_rol`) REFERENCES `rol` (`id_rol`))
+#0 C:\xampp\htdocs\Codeigniter\Materno\system\Database\MySQLi\Connection.php(292): mysqli->query('DELETE FROM `ro...', 0)
+#1 C:\xampp\htdocs\Codeigniter\Materno\system\Database\BaseConnection.php(670): CodeIgniter\Database\MySQLi\Connection->execute('DELETE FROM `ro...')
+#2 C:\xampp\htdocs\Codeigniter\Materno\system\Database\BaseConnection.php(598): CodeIgniter\Database\BaseConnection->simpleQuery('DELETE FROM `ro...')
+#3 C:\xampp\htdocs\Codeigniter\Materno\system\Database\BaseBuilder.php(2225): CodeIgniter\Database\BaseConnection->query('DELETE FROM `ro...', Array, false)
+#4 C:\xampp\htdocs\Codeigniter\Materno\system\Model.php(359): CodeIgniter\Database\BaseBuilder->delete()
+#5 C:\xampp\htdocs\Codeigniter\Materno\system\BaseModel.php(963): CodeIgniter\Model->doDelete(Array, false)
+#6 C:\xampp\htdocs\Codeigniter\Materno\app\Controllers\RestSeguridadRolController.php(150): CodeIgniter\BaseModel->delete(Array)
+#7 C:\xampp\htdocs\Codeigniter\Materno\system\CodeIgniter.php(832): App\Controllers\RestSeguridadRolController->delete('3')
+#8 C:\xampp\htdocs\Codeigniter\Materno\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\RestSeguridadRolController))
+#9 C:\xampp\htdocs\Codeigniter\Materno\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\xampp\htdocs\Codeigniter\Materno\index.php(37): CodeIgniter\CodeIgniter->run()
+#11 {main}
+CRITICAL - 2025-01-02 20:03:43 --> Trying to access array offset on value of type null
+#0 C:\xampp\htdocs\Codeigniter\Materno\app\Controllers\RestSeguridadPermisoController.php(70): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Trying to acces...', 'C:\\xampp\\htdocs...', 70)
+#1 C:\xampp\htdocs\Codeigniter\Materno\system\CodeIgniter.php(832): App\Controllers\RestSeguridadPermisoController->create()
+#2 C:\xampp\htdocs\Codeigniter\Materno\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\RestSeguridadPermisoController))
+#3 C:\xampp\htdocs\Codeigniter\Materno\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 C:\xampp\htdocs\Codeigniter\Materno\index.php(37): CodeIgniter\CodeIgniter->run()
+#5 {main}
